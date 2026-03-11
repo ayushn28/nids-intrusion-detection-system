@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pkl
+
+# Node
+node_modules/
+
+# Dataset
+data/
+
+# Environment
+.env
+
+# OS
+.DS_Store
